@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "twiggy-genie": {
+      "command": "python",
+      "args": ["-m", "mcp_server.server"],
+      "cwd": "C:\\IndiaAiOpenProject\\twiggy_genie_v1",
+      "env": {
+        "TWIGGY_API_URL": "http://127.0.0.1:8000",
+        "TWIGGY_API_TOKEN": "<paste-authenticated-bearer-token>",
+        "TWIGGY_MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}
