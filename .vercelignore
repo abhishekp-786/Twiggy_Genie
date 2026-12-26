@@ -19,3 +19,6 @@ skills-lock.json
 *.sqlite3-wal
 .env
 .env.*
+
+package.json
+package-lock.json
